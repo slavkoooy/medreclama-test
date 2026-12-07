@@ -1,0 +1,32 @@
+.person {
+    display: flex;
+    max-width: 300px;
+}
+
+.person__img {
+    width: 48px;
+    height: 48px;
+}
+
+.person__img img {
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.person__description {
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 0 20px;
+    font-size: 1.5rem;
+}
+
+.person__role {
+    order: 1;
+    margin: 0 0 5px;
+    color: var(--dark-gray);
+}
+
+.person__name {
+    order: 2;
+    font-weight: 700;
+}

@@ -1,0 +1,32 @@
+.article__header {
+    margin: 0 0 50px;
+    display: grid;
+    grid-template-columns: 302fr 183fr;
+    gap: 20px;
+}
+
+.article__title {
+    font-size: 4rem;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.article__img img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+}
+
+@media (max-width: 1023px) {
+    .article__header {
+        display: flex;
+        flex-direction: column;
+        margin: 0 0 30px;
+    }
+}
+
+@media (max-width: 767px) {
+    .article__title {
+        font-size: 3.4rem;
+    }
+}

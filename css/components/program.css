@@ -1,0 +1,37 @@
+.program {
+    margin: 2.5rem 0 2.5rem;
+    font-size: 1.7rem;
+}
+
+.program__title {
+    margin: 0 0 1.7rem;
+    font-weight: 700;
+}
+
+.program__list {
+    list-style:none
+}
+
+.list__item {
+    position: relative;
+    margin: 0 0 1rem;
+    padding: 0 0 0 15px;
+    font-size: 1.7rem;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.list__item::before {
+    position: absolute;
+    top: 11px;
+    left: 1px;
+    content: "";
+    width: 6px;
+    height: 6px;
+    background-color: var(--blue);
+    border-radius: 50%;
+}
+
+.list__item::marker {
+  color: var(--blue);
+}

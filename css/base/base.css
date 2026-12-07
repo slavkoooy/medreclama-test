@@ -1,0 +1,18 @@
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+body, h2, h3, ul, ol, p {
+    margin: 0;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: var(--black)
+}
+
+ul, ol {
+    padding: 0;
+}

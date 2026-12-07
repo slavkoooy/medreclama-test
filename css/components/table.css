@@ -1,0 +1,37 @@
+.table-wrap {
+    width: fit-content;
+    max-width: 100%;
+    margin: 1.7rem 0;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.table {
+    font-size: 1.5rem;
+    background-color: var(--gray);
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 14px 18px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.table th {
+    color: var(--dark-gray);
+    background-color: var(--middle-gray);
+}
+
+.table td {
+    border-bottom: 1px solid var(--middle-gray);
+}
+
+table td:first-child {
+    font-weight: 700;
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}

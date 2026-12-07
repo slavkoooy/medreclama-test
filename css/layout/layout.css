@@ -1,0 +1,19 @@
+.article {
+    max-width: 990px;
+    margin: 0px auto;
+    padding: 30px 20px 50px;
+}
+
+@media (max-width: 1023px) {
+    .article {
+        margin: 48px 0;
+        padding: 0 30px;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+    .article {
+        padding: 0 20px;
+    }
+}
